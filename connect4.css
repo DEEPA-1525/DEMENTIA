@@ -1,0 +1,16 @@
+body{
+     
+    font-family: Arial,Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+#board{
+    height: 540px;
+    width: 630px;
+
+    background-color: aqua;
+    border: 10px solid black;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
